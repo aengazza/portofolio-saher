@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saher Hartansyah — IT Support & System Administration</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="logo">
+                <span class="logo-dot"></span>
+                Saher<span class="logo-accent">.</span>
+            </div>
+            <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#keahlian">Keahlian</a></li>
+                <li><a href="#proyek">Proyek</a></li>
+                <li><a href="#sertifikasi">Sertifikasi</a></li>
+                <li><a href="#karier">Karier</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" title="Ganti tema">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+            <a href="#contact" class="nav-cta">Hubungi Saya</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-bg-blob"></div>
+        <div class="hero-inner">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <i class="fas fa-circle-check"></i> Tersedia untuk Peluang Kerja
+                </div>
+                <h1>
+                    <span class="h1-name glitch" data-text="Saher Hartansyah">Saher Hartansyah</span>
+                </h1>
+                <div class="hero-roles-block">
+                    <span class="roles-bar"></span>
+                    <div class="roles-lines">
+                        <p class="typing-text" id="typingText"></p>
+                        <p>Network Technician &middot; Server Administration</p>
+                    </div>
+                </div>
+                <p class="hero-desc">
+                    Siswa <span class="hd-bold">SMK Wikrama Bogor</span> jurusan Teknik Komputer
+                    dan Jaringan dengan keahlian dalam
+                    <span class="hd-bold">IT Support</span>, administrasi sistem Linux &amp; Windows,
+                    dan pemeliharaan jaringan komputer. Telah menyelesaikan
+                    <span class="hd-bold">5 proyek teknis</span> mencakup konfigurasi server,
+                    monitoring jaringan dengan Zabbix, keamanan jaringan dengan OPNsense, dan
+                    deployment <span class="hd-bold">AWS Cloud</span> — siap memberikan dukungan
+                    teknis yang handal di lingkungan kerja nyata.
+                </p>
+                <div class="hero-btns">
+                    <a href="#proyek" class="btn-fill">Lihat Proyek</a>
+                    <a href="#karier" class="btn-line">Tujuan Karier</a>
+                </div>
+            </div>
+            <div class="hero-card-wrap" id="tiltCard">
+                <div class="hero-id-card">
+                    <div class="id-card-top">
+                        <div class="id-avatar">
+                            <img src="Gemini_Generated_Image_pjz5uupjz5uupjz5.png" alt="Saher Hartansyah">
+                        </div>
+                        <div class="id-status">
+                            <span class="pulse"></span> Online
+                        </div>
+                    </div>
+                    <div class="id-card-body">
+                        <h3>Saher Hartansyah</h3>
+                        <p class="id-role">IT Support & SysAdmin</p>
+                        <div class="id-divider"></div>
+                        <div class="id-stats">
+                            <div class="id-stat">
+                                <strong class="counter" data-target="5">0</strong>
+                                <span>Proyek</span>
+                            </div>
+                            <div class="id-stat">
+                                <strong class="counter" data-target="10" data-suffix="+">0</strong>
+                                <span>Tools</span>
+                            </div>
+                            <div class="id-stat">
+                                <strong class="counter" data-target="1">0</strong>
+                                <span>Sertifikasi</span>
+                            </div>
+                        </div>
+                        <div class="id-tags">
+                            <span>IT Support</span>
+                            <span>Linux</span>
+                            <span>Mikrotik</span>
+                            <span>Zabbix</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- KEAHLIAN -->
+    <section id="keahlian" class="section section-tinted">
+        <div class="wrap">
+            <div class="section-label">Kemampuan</div>
+            <h2 class="section-heading">Keahlian Teknis</h2>
+            <div class="skills-grid">
+                <div class="skill-card fade-up">
+                    <div class="sk-icon hw"><i class="fas fa-network-wired"></i></div>
+                    <h3>Networking & Routing</h3>
+                    <ul>
+                        <li>Konfigurasi Jaringan Dasar</li>
+                        <li>Mikrotik (Routing & Hotspot)</li>
+                        <li>Cisco Packet Tracer</li>
+                        <li>Firewall Dasar</li>
+                        <li>DNS & DHCP Server</li>
+                    </ul>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="sk-icon sw"><i class="fab fa-linux"></i></div>
+                    <h3>System & Server</h3>
+                    <ul>
+                        <li>Linux Debian</li>
+                        <li>Windows OS & Windows Server</li>
+                        <li>Web Server & Mail Server</li>
+                        <li>SFTP Server</li>
+                        <li>SSH & Remote Administration</li>
+                    </ul>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="sk-icon net"><i class="fab fa-aws"></i></div>
+                    <h3>Cloud Computing — AWS</h3>
+                    <ul>
+                        <li>AWS VPC & EC2 Deployment</li>
+                        <li>Arsitektur Jaringan Virtual</li>
+                        <li>Instance Linux di AWS</li>
+                        <li>Cloud Infrastructure</li>
+                        <li>Simulasi Server Cloud</li>
+                    </ul>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="sk-icon hd"><i class="fas fa-robot"></i></div>
+                    <h3>Automation & DevOps</h3>
+                    <ul>
+                        <li>Ansible Playbook</li>
+                        <li>Configuration Management</li>
+                        <li>Virtual Machine Setup</li>
+                        <li>Infrastructure as Code</li>
+                        <li>Automated Deployment</li>
+                    </ul>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="sk-icon sec"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Keamanan Jaringan</h3>
+                    <ul>
+                        <li>OPNsense Firewall</li>
+                        <li>Traffic Monitoring</li>
+                        <li>Simulasi Keamanan Jaringan</li>
+                        <li>Access Control</li>
+                        <li>Network Security Dasar</li>
+                    </ul>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="sk-icon tools"><i class="fas fa-server"></i></div>
+                    <h3>Infrastruktur & Tools</h3>
+                    <ul>
+                        <li>Virtualisasi (VM / VirtualBox)</li>
+                        <li>Wireshark & Packet Tracer</li>
+                        <li>GNS3 / EVE-NG</li>
+                        <li>SSH & Remote Management</li>
+                        <li>Dokumentasi Teknis</li>
+                    </ul>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="sk-icon cabling"><i class="fas fa-ethernet"></i></div>
+                    <h3>Cabling & Physical Network</h3>
+                    <ul>
+                        <li>Crimping Kabel RJ-45</li>
+                        <li>Instalasi Perangkat Keras Jaringan</li>
+                        <li>Setup RouterBoard Mikrotik</li>
+                        <li>Setup Access Point</li>
+                        <li>Structured Cabling</li>
+                    </ul>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="sk-icon interp"><i class="fas fa-users"></i></div>
+                    <h3>Interpersonal</h3>
+                    <ul>
+                        <li>Problem Solving (Troubleshooting Analitis)</li>
+                        <li>Kerja Sama Tim</li>
+                        <li>Komunikasi Teknis</li>
+                        <li>Teliti & Disiplin</li>
+                        <li>Bertanggung Jawab</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="proyek" class="section">
+        <div class="wrap">
+            <div class="section-label">Pengalaman</div>
+            <h2 class="section-heading">Proyek & Kegiatan</h2>
+            <div class="projects-list">
+                <div class="project-item fade-up">
+                    <div class="pi-num">01</div>
+                    <div class="pi-content">
+                        <h3>ASAT Uji Kelayakan</h3>
+                        <p>Proyek pengujian kelayakan sistem jaringan menggunakan infrastruktur Linux, konfigurasi Mikrotik untuk routing dan manajemen jaringan, serta integrasi dengan layanan AWS Cloud.</p>
+                        <div class="pi-tags">
+                            <span>Linux</span><span>Mikrotik</span><span>AWS Cloud</span>
+                        </div>
+                    </div>
+                    <a href="#" class="pi-link"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="project-item fade-up">
+                    <div class="pi-num">02</div>
+                    <div class="pi-content">
+                        <h3>Superlab</h3>
+                        <p>Implementasi laboratorium virtual berbasis Linux dengan pemanfaatan layanan Cloud AWS untuk simulasi lingkungan jaringan dan server yang scalable dan terisolasi.</p>
+                        <div class="pi-tags">
+                            <span>Linux</span><span>Cloud AWS</span>
+                        </div>
+                    </div>
+                    <a href="#" class="pi-link"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="project-item fade-up">
+                    <div class="pi-num">03</div>
+                    <div class="pi-content">
+                        <h3>Automation Ansible 2VN Menggunakan Client</h3>
+                        <p>Otomasi konfigurasi dua virtual node menggunakan Ansible sebagai configuration management tool, dijalankan di atas Virtual Machine berbasis Linux untuk efisiensi deployment.</p>
+                        <div class="pi-tags">
+                            <span>Ansible</span><span>Virtual Mesin</span><span>Linux</span>
+                        </div>
+                    </div>
+                    <a href="#" class="pi-link"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="project-item fade-up">
+                    <div class="pi-num">04</div>
+                    <div class="pi-content">
+                        <h3>Simulasi Monitoring Jaringan dengan Zabbix</h3>
+                        <p>Instalasi dan konfigurasi Zabbix server di atas Linux untuk monitoring host, service, dan trafik jaringan secara real-time di lingkungan lab virtual.</p>
+                        <div class="pi-tags">
+                            <span>Zabbix</span><span>Linux</span><span>Network Monitoring</span>
+                        </div>
+                    </div>
+                    <a href="#" class="pi-link"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="project-item fade-up">
+                    <div class="pi-num">05</div>
+                    <div class="pi-content">
+                        <h3>Simulasi Keamanan Jaringan dengan OPNsense</h3>
+                        <p>Konfigurasi OPNsense Firewall di dalam virtual machine untuk mengamankan jaringan lokal — mencakup rule firewall, traffic monitoring, dan filtering akses jaringan.</p>
+                        <div class="pi-tags">
+                            <span>OPNsense</span><span>Firewall</span><span>Virtual Mesin</span><span>Linux</span>
+                        </div>
+                    </div>
+                    <a href="#" class="pi-link"><i class="fas fa-download"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERTIFIKASI -->
+    <section id="sertifikasi" class="section section-tinted">
+        <div class="wrap">
+            <div class="section-label">Kredensial</div>
+            <h2 class="section-heading">Sertifikasi</h2>
+            <div class="cert-row">
+                <div class="cert-big fade-up">
+                    <div class="cert-ribbon">Verified</div>
+                    <div class="cert-logo"><i class="fas fa-certificate"></i></div>
+                    <div class="cert-body">
+                        <span class="cert-org">Forage</span>
+                        <h3>IT Support Job Simulation</h3>
+                        <p>Program simulasi kerja resmi dari Forage yang mencakup skenario nyata infrastruktur IT — troubleshooting jaringan, administrasi sistem, dan dokumentasi teknis.</p>
+                        <a href="certi aeng.htm" target="_blank" class="cert-btn">
+                            <i class="fas fa-external-link-alt"></i> Lihat Sertifikat
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-more fade-up">
+                    <h4>Sedang dipelajari</h4>
+                    <div class="learning-item">
+                        <i class="fas fa-network-wired"></i>
+                        <span>Cisco CCNA (Persiapan)</span>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS Cloud Practitioner</span>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fab fa-linux"></i>
+                        <span>Linux Professional Institute (LPIC-1)</span>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fas fa-robot"></i>
+                        <span>Red Hat Ansible Automation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section class="section">
+        <div class="wrap">
+            <div class="section-label">Nilai Lebih</div>
+            <h2 class="section-heading">Keunggulan Profesional</h2>
+            <div class="adv-grid">
+                <div class="adv-item fade-up">
+                    <div class="adv-num">01</div>
+                    <h3>Hands-on IT Support</h3>
+                    <p>Terbiasa mendiagnosis dan menyelesaikan masalah teknis secara langsung — dari troubleshooting perangkat, cabling RJ-45, hingga konfigurasi jaringan.</p>
+                </div>
+                <div class="adv-item fade-up">
+                    <div class="adv-num">02</div>
+                    <h3>Linux & Server Admin</h3>
+                    <p>Berpengalaman membangun dan mengelola Mail Server, SFTP Server, dan Web Server di atas Linux Debian dengan akses remote via SSH.</p>
+                </div>
+                <div class="adv-item fade-up">
+                    <div class="adv-num">03</div>
+                    <h3>Monitoring Sistem</h3>
+                    <p>Menggunakan Zabbix untuk monitoring host, service, dan trafik jaringan secara real-time — memastikan sistem berjalan optimal dan masalah terdeteksi lebih awal.</p>
+                </div>
+                <div class="adv-item fade-up">
+                    <div class="adv-num">04</div>
+                    <h3>Keamanan Jaringan</h3>
+                    <p>Mengkonfigurasi OPNsense Firewall untuk mengamankan jaringan lokal, menerapkan rule filtering, dan melakukan traffic monitoring jaringan.</p>
+                </div>
+                <div class="adv-item fade-up">
+                    <div class="adv-num">05</div>
+                    <h3>Komunikasi & Tim</h3>
+                    <p>Mampu bekerja sama dalam tim maupun individu, berkomunikasi secara teknis, dan menyelesaikan permasalahan dengan pendekatan analitis yang sistematis.</p>
+                </div>
+                <div class="adv-item fade-up">
+                    <div class="adv-num">06</div>
+                    <h3>Terus Berkembang</h3>
+                    <p>Aktif mempersiapkan sertifikasi Cisco IT Essentials, CompTIA A+, dan LPIC-1 untuk memperkuat kompetensi IT Support dan administrasi sistem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KARIER -->
+    <section id="karier" class="section section-tinted">
+        <div class="wrap">
+            <div class="section-label">Tujuan</div>
+            <h2 class="section-heading">Jalur Karier</h2>
+            <div class="career-track">
+                <div class="track-item fade-up active-track">
+                    <div class="track-dot"></div>
+                    <div class="track-content">
+                        <span class="track-level">Sekarang → 1 Tahun</span>
+                        <h3>IT Support / Help Desk Technician</h3>
+                        <p>Memberikan dukungan teknis kepada pengguna, troubleshooting perangkat keras & lunak, konfigurasi jaringan dasar, serta monitoring sistem menggunakan <strong>Zabbix</strong>.</p>
+                        <div class="track-badge">
+                            <i class="fas fa-check-circle"></i> Pernah mengikuti CBT — Maintenance Room
+                        </div>
+                    </div>
+                </div>
+                <div class="track-item fade-up">
+                    <div class="track-dot"></div>
+                    <div class="track-content">
+                        <span class="track-level">1–3 Tahun</span>
+                        <h3>System Administrator</h3>
+                        <p>Mengelola server Linux & Windows, konfigurasi layanan jaringan (DNS, DHCP, Mail, Web), administrasi user, keamanan jaringan dengan <strong>OPNsense</strong>, serta otomasi dengan <strong>Ansible</strong>.</p>
+                    </div>
+                </div>
+                <div class="track-item fade-up">
+                    <div class="track-dot"></div>
+                    <div class="track-content">
+                        <span class="track-level">3–5 Tahun</span>
+                        <h3>Senior SysAdmin / IT Infrastructure Engineer</h3>
+                        <p>Merancang dan mengelola infrastruktur IT enterprise — menggabungkan on-premise dan cloud AWS, monitoring terpusat dengan Zabbix, dan keamanan jaringan end-to-end.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hr-box fade-up">
+                <div class="hr-tag"><i class="fas fa-user-tie"></i> Penilaian Rekrutmen</div>
+                <p>
+                    <strong>Saher Hartansyah</strong> merupakan kandidat yang menjanjikan untuk posisi
+                    <span class="hl">entry-to-junior level</span> di bidang IT Support dan System Administration.
+                    Kombinasi pengalaman troubleshooting, administrasi server Linux, konfigurasi Mikrotik,
+                    monitoring dengan Zabbix, keamanan jaringan OPNsense, dan kemampuan cabling fisik
+                    menjadikannya kandidat teknis yang komprehensif dan siap kerja.
+                </p>
+                <p class="hr-rec">
+                    <i class="fas fa-circle-check"></i>
+                    Direkomendasikan untuk: IT Support Specialist · Help Desk Technician · Junior System Administrator
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact" class="section">
+        <div class="wrap">
+            <div class="section-label">Terhubung</div>
+            <h2 class="section-heading">Hubungi Saya</h2>
+            <div class="contact-layout">
+                <div class="contact-left fade-up">
+                    <p>Terbuka untuk peluang kerja, magang, atau sekadar ngobrol soal jaringan dan cloud. Jangan ragu untuk menghubungi.</p>
+                    <div class="contact-items">
+                        <a href="mailto:saherharta8@gmail.com" class="contact-item">
+                            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span>Email</span>
+                                <strong>saherharta8@gmail.com</strong>
+                            </div>
+                        </a>
+                        <a href="tel:+6285890131410" class="contact-item">
+                            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <span>Telepon</span>
+                                <strong>+62 858-9013-1410</strong>
+                            </div>
+                        </a>
+                        <div class="contact-item">
+                            <div class="ci-icon"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <span>Lokasi</span>
+                                <strong>Kab. Bogor, Jawa Barat</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-row">
+                        <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-right fade-up">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nama</label>
+                                <input type="text" id="name" placeholder="Nama lengkap" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="Email aktif" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea rows="5" id="message" placeholder="Tulis pesan Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            Kirim Pesan <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div id="formFeedback" class="alert-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <span>&copy; 2025 Saher Hartansyah</span>
+            <span>IT Support & SysAdmin Portfolio</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
